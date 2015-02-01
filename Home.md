@@ -6,7 +6,10 @@ A Maya-oriented validation kit for Pyblish.
 
 ### Families
 
-**Modeling**
+- [Model](#model)
+- [Rig](#rig)
+
+##### Model
 
 ```bash
 # Output
@@ -29,18 +32,7 @@ A Maya-oriented validation kit for Pyblish.
 - Models *may* be checked whether they contain the exact same geometry twice
 - Models *may* be checked on non-renamed geo (eg. warn if user has pCube1, pCube2 remaining)
 
-**Layout**
-
-The Layout is the set building process which is created with only references of published assets.
-
-*Note: A layout can also result in a propSet which is a collection of props that is then again used in another layout/set.*
-
-*Note: Terminology here is often confusing, think of layout as creating a: set, collection, group of things or the entirely filled shot environment.*
-
-- Layout *must* only contain referenced nodes (upon extraction)
-- Layout *may* contain deformed referenced nodes (note that the result here is new output shapes which are non-referenced)
-
-**Rigging**
+##### Rig
 
 ```bash
 # Input
@@ -60,6 +52,17 @@ controls
 - Meshes must have object IDs.
 - All rig-nodes that are visible should be non-renderable.
 - Rig should have limited number of display layers (or None at all?)
+
+**Layout**
+
+The Layout is the set building process which is created with only references of published assets.
+
+*Note: A layout can also result in a propSet which is a collection of props that is then again used in another layout/set.*
+
+*Note: Terminology here is often confusing, think of layout as creating a: set, collection, group of things or the entirely filled shot environment.*
+
+- Layout *must* only contain referenced nodes (upon extraction)
+- Layout *may* contain deformed referenced nodes (note that the result here is new output shapes which are non-referenced)
 
 **LookDev**
 
