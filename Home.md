@@ -12,6 +12,11 @@ A Maya-oriented validation kit for Pyblish.
 
 **Modeling**
 
+```bash
+# Output
+[position, UV] per-point
+```
+
 - Models must not have construction history
 - Models must be in a single top group
 - Models must not have any empty null groups
