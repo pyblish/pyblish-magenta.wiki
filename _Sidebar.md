@@ -4,6 +4,10 @@ A Maya-centric kit for Pyblish.
 
 - [[Home|Home]]
 - [[Terminology|Terminology]]
+- [[Folder Layout|Folder Layout]]
+
+**Families**
+
 - [[Layout|Layout]]
 - [[Lookdev|Lookdev]]
 - [[Lighting|Lighting]]
