@@ -5,7 +5,7 @@ A Maya-centric kit for Pyblish.
 - [[Home|Home]]
 - [[Types of assets|Families]]
 - [[Terminology|Terminology]]
-- [[Folder Layout|Folder Layout]]
+- [[Directory Layout|Directory Layout]]
 
 **Stages**
 
