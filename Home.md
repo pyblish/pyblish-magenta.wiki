@@ -51,8 +51,9 @@ The Layout is the set building process which is created with only references of 
 Model
 
 # Output
-Rigged Model
-(Optional) Preview shader
+models
+deformation chain
+controls
 ```
 
 - Joints must be hidden.
