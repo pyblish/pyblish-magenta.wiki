@@ -37,6 +37,7 @@ The Layout is the set building process which is created with only references of 
 - Layout *may* contain deformed referenced nodes (note that the result here is new output shapes which are non-referenced)
 
 **Rigging**
+
 The rigging stage.
 
 **LookDev**
