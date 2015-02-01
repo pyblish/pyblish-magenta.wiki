@@ -1,4 +1,4 @@
-*The key thing I'd like to introduce here is* **encapsulation**
+*Here I'd like to talk about the benefits of encapsulation* :)
 
 ### Goals
 
