@@ -46,7 +46,13 @@ The Layout is the set building process which is created with only references of 
 
 **Rigging**
 
-The rigging stage.
+```bash
+# Input
+Model
+
+# Output
+
+```
 
 **LookDev**
 
