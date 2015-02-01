@@ -1,0 +1,1 @@
+*The key thing I'd like to introduce here is* **encapsulation**
