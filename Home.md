@@ -2,12 +2,6 @@
 
 A Maya-oriented validation kit for Pyblish.
 
-**Terminology**
-
-*dev/development*: The side of the project the user works in. Sometimes in pipelines also referred to as the *work* folder.
-
-*asset*: The side of the project published assets reside in. Sometimes in pipelines also referred to as the *published* or *final* folder.
-
 ---
 
 **Modeling**
