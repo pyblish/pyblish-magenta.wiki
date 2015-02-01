@@ -22,7 +22,6 @@ node type(s): [transform, mesh, nurbsSurface, nurbsCurve]
 - MUST NOT have any namespaces
 - MUST have normal render stats (the double sided, opposite, reflection, refraction attributes)
 - MUST have the correct mesh/geometry naming pattern applied. (eg. _GEO suffix)
-- MUST be extracted without any shaders
 - MUST NOT have any intermediate shapes
 - MAY have non-unique names
 - MAY contain the exact same geometry twice (?)
