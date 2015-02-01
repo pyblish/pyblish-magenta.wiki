@@ -40,6 +40,7 @@ The Layout is the set building process which is created with only references of 
 The rigging stage.
 
 **LookDev**
+
 Look development is the designing of textures and shading for an object. To decouple the 'strict' link between an object's name and the assignment of shader we will use *object IDs* to define what mesh/shape of an asset should get assigned in later stages.
 
 - Shaders may use *shared textures* from a server *resources repository* to reduce memory overhead.
@@ -48,7 +49,9 @@ Look development is the designing of textures and shading for an object. To deco
 - Shaders' specificly designed textures should transfer from dev to asset upon publish (extraction).
 
 **Lighting**
+
 The lighting stage is the scene/shot stage where the render-ready scene gets build and rendered.
 
 **Comp**
+
 This is the compositing stage. Note that this is outside of Maya. (eg. Nuke/Fusion)
