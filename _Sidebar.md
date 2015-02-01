@@ -3,7 +3,7 @@ A Maya-centric kit for Pyblish.
 **Table of Contents**
 
 - [[Home|Home]]
-- [[Families|Families]]
+- [[Types of assets|Families]]
 - [[Terminology|Terminology]]
 - [[Folder Layout|Folder Layout]]
 
