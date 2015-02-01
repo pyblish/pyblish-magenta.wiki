@@ -65,6 +65,6 @@ node type(s): [shadingDependNode]
 
 # Requirements
 
-### RIGREQ03 - MUST have correct Shape names.
+### RIGREQ07 - MUST have correct Shape names.
 
 Which is "{meshTransform}Shape".
