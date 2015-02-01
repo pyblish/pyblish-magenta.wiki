@@ -1,8 +1,10 @@
+![image](https://cloud.githubusercontent.com/assets/2152766/5992875/7932b58a-aa33-11e4-87ef-a1f899b1c441.png)
+
 ### Magenta
 
 A Maya-oriented validation kit for Pyblish.
 
----
+### Families
 
 **Modeling**
 
