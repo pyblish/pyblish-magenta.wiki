@@ -1,0 +1,1 @@
+This is the compositing stage. Note that this is outside of Maya. (eg. Nuke/Fusion)
