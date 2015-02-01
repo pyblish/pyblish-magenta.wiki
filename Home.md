@@ -15,7 +15,9 @@ A Maya-oriented validation kit for Pyblish.
 ```bash
 # Output
 [position, UV] per-point
+[creasing] per-edge
 [user-defined attributes] per-shape
+[transform] per-node
 ```
 
 - Models must not have construction history
