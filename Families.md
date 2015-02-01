@@ -1,3 +1,5 @@
+**Table of contents**
+
 - [Model](#model)
 - [Rig](#rig)
 - [Shader](#shader)
