@@ -1,6 +1,6 @@
-*Here I'd like to talk about the benefits of encapsulation* :)
-
 ### Goal
+
+To provide for a object-oriented directory layout, with the following features.
 
 - Little or no duplication of *information*
 - Programmability
