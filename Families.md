@@ -21,7 +21,7 @@ node type(s): [transform, mesh, nurbsSurface, nurbsCurve]
 - **REQ04**: MUST have a single uv-set (the default *map1*)
 - **REQ05**: MUST NOT have non-manifold geometry
 - **REQ06**: MUST NOT have lamina faces (faces sharing all edges)
-- **REQ07**: MUST have correct Shape names
+- [**REQ07**](#RIGREQ07): MUST have correct Shape names
 - **REQ08**: MUST NOT have any namespaces
 - **REQ09**: MUST have normal render stats (the double sided, opposite, reflection, refraction attributes)
 - **REQ10**: MUST have the correct mesh/geometry naming pattern applied. (eg. _GEO suffix)
