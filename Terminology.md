@@ -1,5 +1,5 @@
 #### development
-Per asset, per stage. E.g. `scene1/animation` or `HeroCharacter/rigging`
+Per asset, per stage. E.g. `shot1/animation` or `HeroCharacter/rigging`
 > Synonyms: *dev*, *work*.
 
 #### published
