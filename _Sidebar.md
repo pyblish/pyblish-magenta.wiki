@@ -6,8 +6,11 @@ A Maya-centric kit for Pyblish.
 - [[Terminology|Terminology]]
 - [[Folder Layout|Folder Layout]]
 
-**Families**
+**Stages**
 
+- [[Modeling|Modeling]]
+- [[Rigging|Rigging]]
+- [[Animation|Animation]]
 - [[Layout|Layout]]
 - [[Lookdev|Lookdev]]
 - [[Lighting|Lighting]]
