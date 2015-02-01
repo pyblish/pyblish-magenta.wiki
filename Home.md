@@ -63,6 +63,7 @@ controls
 - All rigs should have a Maya characterSet (this should be optional; in some bigger rigs characterSets have made scenes slower by 10x)
 - Meshes must have object IDs.
 - All rig-nodes that are visible should be non-renderable.
+- Rig should have limited number of display layers (or None at all?)
 
 **LookDev**
 
