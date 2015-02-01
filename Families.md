@@ -1,3 +1,5 @@
+Every possible type or category of asset that can be persisted on disk as one or more files.
+
 **Table of contents**
 
 - [Model](#model)
