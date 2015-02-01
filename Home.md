@@ -51,8 +51,16 @@ The Layout is the set building process which is created with only references of 
 Model
 
 # Output
-
+Rigged Model
+(Optional) Preview shader
 ```
+
+- Joints must be hidden.
+- Attributes (those not used for controls) should be locked and hidden for animators.
+- All animatable controls should contain a consistent suffix.
+- All rigs should have a Maya characterSet (this should be optional; in some bigger rigs characterSets have made scenes slower by 10x)
+- Meshes must have object IDs.
+- All rig-nodes that are visible should be non-renderable.
 
 **LookDev**
 
