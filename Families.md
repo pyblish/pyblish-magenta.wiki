@@ -14,7 +14,7 @@ node type(s): [transform, mesh, nurbsSurface, nurbsCurve]
 ```
 - MUST NOT have construction history
 - MUST be in a single top group
-- MUST NOT have any empty null groups
+- MUST NOT have any empty transforms
 - MUST have a single uv-set (the default *map1*)
 - MUST NOT have non-manifold geometry
 - MUST NOT have lamina faces (faces sharing all edges)
