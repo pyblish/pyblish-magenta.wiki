@@ -9,6 +9,9 @@ Every possible type or category of asset that can be persisted on disk as one or
 ##### Model
 
 ```bash
+# input
+none
+
 # output
 node type(s): [transform, mesh, nurbsSurface, nurbsCurve]
 ```
