@@ -1,3 +1,3 @@
 Look development is the designing of textures and shading for an object. To decouple the 'strict' link between an object's name and the assignment of shader we will use *object IDs* to define what mesh/shape of an asset should get assigned in later stages.
 
-- Shaders specifically designed textures should transfer from dev to asset upon publish (extraction). (marcus: elaborate?)
+- Shaders specifically designed textures should transfer from dev to asset upon publish (extraction). This means that the textures created in the work folder that are used within Maya as textured should be transferred to the asset folder (get published for wherever they are used; this also means repathing file nodes to the asset path)
