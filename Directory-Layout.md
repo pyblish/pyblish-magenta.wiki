@@ -1,4 +1,6 @@
-### Example Directory Layout (dev: workspace-oriented; published: asset-oriented)
+### Example Directory Layout 
+
+**(dev: workspace-oriented; published: asset-oriented)**
 
 The development side is *workspace* oriented. A workspace can be defined as a department or stage in production, for example: Modeling, Animation, LookDev, Rigging, Lighting, Compositing, etc.
 
