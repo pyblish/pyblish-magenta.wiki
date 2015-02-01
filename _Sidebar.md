@@ -3,8 +3,8 @@ A Maya-centric kit for Pyblish.
 **Table of Contents**
 
 - [[Home|Home]]
-- [[Terminology|Terminology]]
 - [[Families|Families]]
+- [[Terminology|Terminology]]
 - [[Folder Layout|Folder Layout]]
 
 **Stages**
