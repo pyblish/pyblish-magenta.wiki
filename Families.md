@@ -19,7 +19,6 @@ node type(s): [transform, mesh, nurbsSurface, nurbsCurve]
 - MUST NOT have non-manifold geometry
 - MUST NOT have lamina faces (faces sharing all edges)
 - MUST have correct Shape names (which is "{meshTransform}Shape")
-- MUST NOT have empty namespaces
 - MUST NOT have any namespaces
 - MUST have normal render stats (the double sided, opposite, reflection, refraction attributes)
 - MUST have the correct mesh/geometry naming pattern applied. (eg. _GEO suffix)
