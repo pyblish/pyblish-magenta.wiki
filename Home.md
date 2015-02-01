@@ -59,6 +59,7 @@ controls
 - Joints must be hidden.
 - Attributes (those not used for controls) should be locked and hidden for animators.
 - All animatable controls should contain a consistent suffix.
+- All animatable controls must not have any animation applied.
 - All rigs should have a Maya characterSet (this should be optional; in some bigger rigs characterSets have made scenes slower by 10x)
 - Meshes must have object IDs.
 - All rig-nodes that are visible should be non-renderable.
