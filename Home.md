@@ -8,15 +8,13 @@ A Maya-oriented validation kit for Pyblish.
 
 - [Model](#model)
 - [Rig](#rig)
+- [Shader](#shader)
 
 ##### Model
 
 ```bash
-# Output
-[position, UV] per-point
-[creasing] per-edge
-[user-defined attributes] per-shape
-[transform] per-node
+# output
+node type(s): [transform, mesh, nurbsSurface, nurbsCurve]
 ```
 - MUST NOT have construction history
 - MUST be in a single top group
@@ -33,13 +31,11 @@ A Maya-oriented validation kit for Pyblish.
 ##### Rig
 
 ```bash
-# Input
-Model
+# input
+model(s)
 
-# Output
-models
-deformation chain
-controls
+# output
+node type(s): [any]
 ```
 
 - MUST not have joints visible.
@@ -53,5 +49,12 @@ controls
 
 #### Shader
 
+```bash
+# input
+model(s)
+
+# output
+node type(s): [shadingDependNode]
+```
 - MAY use textures from a server resources repository.
 - MAY use textures from a project resources repository.
