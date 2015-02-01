@@ -1,6 +1,6 @@
 *The key thing I'd like to introduce here is* **encapsulation**
 
-### Benefits
+### Goals
 
 - Little or no duplication of *information* (not the same as physical files)
 - Programmability
@@ -8,4 +8,4 @@
 - Logistical (archiving, outsourcing)
 - Logical (think "object-oriented")
 
-It ultimately opens up doors to techniques previously impossible; such as sidecar files for metadata.
+To ultimately open up doors to techniques previously impossible; such as sidecar files for metadata.
