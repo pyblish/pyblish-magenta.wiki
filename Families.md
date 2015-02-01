@@ -66,6 +66,8 @@ model(s)
 node type(s): [shadingDependNode]
 ```
 
+<u>Requirements</u>
+
 - **REQ01** MAY use textures from a server resources repository.
 - **REQ02** MAY use textures from a project resources repository.
 
