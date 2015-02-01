@@ -1,7 +1,7 @@
-#### private
-Individual, per-user workspace.
+#### development
+Per asset, per stage. E.g. `scene1/animation` or `HeroCharacter/rigging`
 > Synonyms: *dev*, *work*.
 
-#### public
+#### published
 Shared or otherwise finalised content.
-> Synonyms: *published*, *shared*, *final*
+> Synonyms: *public*, *shared*, *final*
