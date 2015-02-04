@@ -21,12 +21,12 @@ node type(s): [transform, mesh, nurbsSurface, nurbsCurve]
 - **REQ01** MUST NOT have construction history
 - **REQ02** MUST be in a single top group
 - **REQ03** MUST NOT have any empty transforms
-- **REQ04** MUST have a single uv-set (the default *map1*)
+- [**REQ04**](#rigreq04) MUST have a single uv-set
 - **REQ05** MUST NOT have non-manifold geometry
 - **REQ06** MUST NOT have lamina faces (faces sharing all edges)
-- [**REQ07**](#rigreq07): MUST have correct Shape names
+- [**REQ07**](#rigreq07) MUST have correct Shape names
 - **REQ08** MUST NOT have any namespaces
-- **REQ09** MUST have normal render stats (the double sided, opposite, reflection, refraction attributes)
+- [**REQ09**](#rigreq09) MUST have normal render stats
 - **REQ10** MUST have the correct mesh/geometry naming pattern applied. (eg. _GEO suffix)
 - **REQ11** MUST NOT have any intermediate shapes
 - **REQ12** MAY have non-unique names
@@ -73,7 +73,17 @@ node type(s): [shadingDependNode]
 
 # Requirements
 
+### RIGREQ04
+> MUST have a single uv-set
+
+The default *map1*
+
 ### RIGREQ07
 > MUST have correct Shape names.
 
 Which is "{meshTransform}Shape".
+
+### RIGREQ09
+> MUST have normal render stats
+
+The double sided, opposite, reflection, refraction attributes.
