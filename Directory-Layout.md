@@ -9,7 +9,7 @@ By default we differentiate between two types of entities within a project: **As
 - {project}/shots/
 ```
 
-Here are some example for **Assets**:
+Here are some examples for **Assets**:
 
 ```
 - {project}/assets/ben/modeling/work
@@ -20,12 +20,12 @@ Here are some example for **Assets**:
 - {project}/assets/ben/lookdev/publish
 ```
 
-Here are some example for **Shots**:
+Here are some examples for **Shots**:
 ```
-- {project}/assets/s01e01/sh1000/animation/work
-- {project}/assets/s01e01/sh1000/animation/publish
-- {project}/assets/s01e01/sh1000/lighting/work
-- {project}/assets/s01e01/sh1000/lighting/publish
-- {project}/assets/s01e01/sh1000/comp/work
-- {project}/assets/s01e01/sh1000/comp/publish
+- {project}/shots/s01e01/sh1000/animation/work
+- {project}/shots/s01e01/sh1000/animation/publish
+- {project}/shots/s01e01/sh1000/lighting/work
+- {project}/shots/s01e01/sh1000/lighting/publish
+- {project}/shots/s01e01/sh1000/comp/work
+- {project}/shots/s01e01/sh1000/comp/publish
 ```
