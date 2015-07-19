@@ -1,61 +1,31 @@
 ### Example Directory Layout 
 
-**(dev: workspace-oriented; published: asset-oriented)**
+The directory layout we recommend is an asset-oriented one where the asset itself is the the top level containing all its own data within it. Within each asset we separate into different stages of the pipeline referred to as **Tasks**, for example: Modeling, Animation, LookDev, Rigging, Lighting, Compositing, etc.
 
-The development side is *workspace* oriented. A workspace can be defined as a department or stage in production, for example: Modeling, Animation, LookDev, Rigging, Lighting, Compositing, etc.
+By default we differentiate between two types of entities within a project: **Assets** and **Shots**. To clarify this distinction within the directory layout we separate these two entities into their own folders:
 
-The published/asset side is *asset* oriented. An asset can be either a model (or collection of models) or a shot/sequence.
-
-Here are some examples from **dev**:
-
-*Per-Model*
 ```
-- {project}/dev/modeling/characters/heroChar/maya
-- {project}/dev/modeling/characters/heroChar/data/obj
-- {project}/dev/rigging/characters/heroChar/maya
-- {project}/dev/lookDev/characters/heroChar/maya
-- {project}/dev/lookDev/characters/heroChar/photoshop
+- {project}/assets/
+- {project}/shots/
 ```
 
-*Per-Shot*
-```
-- {project}/dev/animation/s01e01/sq010_sh010_aroundCorner
-- {project}/dev/animation/s01e01/sq010_sh020_heroCU
-- {project}/dev/animation/s01e01/sq010_sh020_heroCU
-- {project}/dev/fx/s01e01/sq010_sh020_heroCU/houdini
-- {project}/dev/fx/s01e01/sq010_sh020_heroCU/maya
-```
+Here are some example for **Assets**:
 
-And some examples from **asset**:
-
-*Per-Model*
 ```
-- {project}/asset/model/characters/heroChar/model
-- {project}/asset/model/characters/heroChar/rig
-- {project}/asset/model/characters/heroChar/shaders
-- {project}/asset/model/characters/heroChar/textures
+- {project}/assets/ben/modeling/work
+- {project}/assets/ben/modeling/publish
+- {project}/assets/ben/rigging/work
+- {project}/assets/ben/rigging/publish
+- {project}/assets/ben/lookdev/work
+- {project}/assets/ben/lookdev/publish
 ```
 
-*Per-Shot*
+Here are some example for **Shots**:
 ```
-- {project}/asset/shots/s01e01/animation/sq010_sh010_aroundCorner/caches
-- {project}/asset/shots/s01e01/animation/sq010_sh010_aroundCorner/cameras
-- {project}/asset/shots/s01e01/animation/sq010_sh010_aroundCorner/scenes
-- {project}/asset/shots/s01e01/animation/sq010_sh010_aroundCorner/cameras
-- {project}/asset/shots/s01e01/animation/sq010_sh010_aroundCorner/scenes
-- {project}/asset/renders/s01e01/edit
-- {project}/asset/renders/s01e01/maya/sq010_sh010_aroundCorner
-- {project}/asset/renders/s01e01/comp/sq010_sh010_aroundCorner
-- {project}/asset/renders/s01e01/playblast/sq010_sh010_aroundCorner
+- {project}/assets/s01e01/sh1000/animation/work
+- {project}/assets/s01e01/sh1000/animation/publish
+- {project}/assets/s01e01/sh1000/lighting/work
+- {project}/assets/s01e01/sh1000/lighting/publish
+- {project}/assets/s01e01/sh1000/comp/work
+- {project}/assets/s01e01/sh1000/comp/publish
 ```
-
-#### Pros
-- Development and published assets are completely separate (project/dev vs project/asset)
-  - One of the original concepts whas that you should be able to back up a full 'final' version of a project by only transferring the assets folder. (Though this ended up being invalid as we've had separate resources repositories) Next iteration should improve on this.
-- The development side being workspace oriented allows bigger studios to keep departments completely separate (rigging won't touch modeling).
-- For the artist it's easy to understand where they should be working for a specific task (eg. Animation or Modeling)
-
-
-#### Cons
-- Hard for newcomers to see how the workspace data gets reformed into the asset oriented space and know where it ends up.
-- Sometimes the asset oriented structure is nested in a (to newcomers) confusing manner, eg. {project}/asset/shots/{parentHierarchy}/animation/{assetName}
