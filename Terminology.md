@@ -2,15 +2,23 @@
 Per asset, per task. E.g. `shot1/animation` or `HeroCharacter/rigging`
 > Synonyms: *development*.
 
+
 #### Published
 Shared or otherwise finalised content.
 > Synonyms: *public*, *shared*, *final*
 
+
 #### Project
 The project is the highest level overview. A project is also depicted as the "root" since it will hold all it encompasses, any content whatsoever. Such content is described below.
 
+
 #### Item
-The name of the item you're working on. It's the name of the asset or shot. For example our character "ben" or the shot "1000".
+
+Items can be arbitrarily nested and define the level you work at. 
+Anything that can be worked within is considered and item, so in practice you say "I'm working on item X".
+It's the name of the asset or shot.
+For example our character "ben" or the shot "1000".
+
 
 #### Task
 A single step/stage in the production of the item. For example "modeling" or "rigging".
@@ -21,11 +29,14 @@ More complex tasks can be broken down into multiple task chunks to ease multiple
 
 The naming convention to use "animation" (or "anim"?) for simpler default *Items* is purely cosmetic and social to recommend a standardized flow for an *Item*.
 
+
 #### Family
 The type of output data coming from the artist working in the task. These can range from model, rig, lookdev to pointcache or even review. This is the Family used to define the content within the Pyblish plug-ins. A single Task can have any type of Family as output.
 
+
 #### Component
 The component is the output data the artist is generating, in most scenarios there would be a "default" expected output so we recommend outputting as such: ben_default. Other instances then could be: ben_hires or ben_proxy. Similarly the separate pointcaches from an animation scene would all be there own instance (within the family of pointcache).
+
 
 #### Version
 This would the be automatically incrementing version number of the output data. Each family/instance combination would have its own versioning since it is its own version of the output data that it represents.
