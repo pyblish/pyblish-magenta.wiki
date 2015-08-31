@@ -6,6 +6,9 @@ Per asset, per task. E.g. `shot1/animation` or `HeroCharacter/rigging`
 Shared or otherwise finalised content.
 > Synonyms: *public*, *shared*, *final*
 
+#### Project
+The project is the highest level overview. A project is also depicted as the "root" since it will hold all it encompasses, any content whatsoever. As described below.
+
 #### Item
 The name of the item you're working on. It's the name of the asset or shot. For example our character "ben" or the shot "1000".
 
