@@ -1,8 +1,8 @@
-#### development
-Per asset, per stage. E.g. `shot1/animation` or `HeroCharacter/rigging`
-> Synonyms: *work*.
+#### Work
+Per asset, per task. E.g. `shot1/animation` or `HeroCharacter/rigging`
+> Synonyms: *development*.
 
-#### published
+#### Published
 Shared or otherwise finalised content.
 > Synonyms: *public*, *shared*, *final*
 
