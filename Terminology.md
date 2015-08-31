@@ -14,6 +14,10 @@ A single step/stage in the production of the item. For example "modeling" or "ri
 
 * Note: Since any Task can output any type of data it's all up to the "workflow" of the project to make assumptions about what data is created where. For example it's recommended (since it makes sense) that a "modeling" task is done to create the final model for a character.
 
+More complex tasks can be broken down into multiple task chunks to ease multiple artists working on their own *Task*. For example "animationBackground" and "animationForeground".
+
+The naming convention to use "animation" (or "anim"?) for simpler default *Items* is purely cosmetic and social to recommend a standardized flow for an *Item*.
+
 #### Family
 The type of output data coming from the artist working in the task. These can range from model, rig, lookdev to pointcache or even review. This is the Family used to define the content within the Pyblish plug-ins. A single Task can have any type of Family as output.
 
