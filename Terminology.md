@@ -12,6 +12,21 @@ Shared or otherwise finalised content.
 The project is the highest level overview. A project is also depicted as the "root" since it will hold all it encompasses, any content whatsoever. Such content is described below.
 
 
+#### Types of Items
+By default we differentiate between two different item types: "Shots" and "Assets". Each Type of Item has a predefined levels of hierarchy for its contained Items. For example Shots has 2 levels whereas Assets have 1:
+
+```
+assets/ben
+assets/table
+assets/chair
+
+film/seq01/1000
+film/seq01/2000
+film/seq01/3000
+```
+
+A project can have any amount of Item types defined. By default we use the two described above.
+
 #### Item
 
 Items can be arbitrarily nested and define the level you work at. 
