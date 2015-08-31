@@ -25,15 +25,16 @@ film/seq01/2000
 film/seq01/3000
 ```
 
-A project can have any amount of Item types defined. By default we use the two described above.
 It's the leaf item that is considered to be the Item. eg. asset `ben` or shot `1000`.
+
+A project can have any amount of Item types defined. By default we use the two described above.
 
 #### Item
 
-Items can be arbitrarily nested and define the level you work at. 
 Anything that can be worked within is considered and item, so in practice you say "I'm working on item X".
-It's the name of the asset or shot.
-For example our character "ben" or the shot "1000".
+It's the leaf element in the hierarchy.
+
+For example it's name of the asset or shot, like our asset `ben` or the shot `1000`.
 
 
 #### Task
