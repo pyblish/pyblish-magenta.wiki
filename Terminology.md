@@ -26,6 +26,7 @@ film/seq01/3000
 ```
 
 A project can have any amount of Item types defined. By default we use the two described above.
+It's the leaf item that is considered to be the Item. eg. asset `ben` or shot `1000`.
 
 #### Item
 
