@@ -13,7 +13,7 @@ The project is the highest level overview. A project is also depicted as the "ro
 
 
 #### Types of Items
-By default we differentiate between two different item types: "Shots" and "Assets". Each Type of Item has a predefined levels of hierarchy for its contained Items. For example Shots has 2 levels whereas Assets have 1:
+Each Type of Item has a predefined levels of hierarchy for its contained Items. By default we differentiate between two different item types: *"Shots"* and *"Assets"*. For example *Assets* have one level whereas *Shots* have two:
 
 ```
 assets/ben
