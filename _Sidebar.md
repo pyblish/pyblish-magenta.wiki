@@ -2,9 +2,9 @@ A Maya-centric kit for Pyblish.
 
 **Table of Contents**
 
-- [[Home|Home]]
-- [[Terminology|Terminology]]
-- [[Directory Layout|Directory Layout]]
+- [[Home]]
+- [[Terminology]]
+- [[Directory Layout]]
 
 **Stages**
 
