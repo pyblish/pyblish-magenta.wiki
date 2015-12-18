@@ -1,18 +1,22 @@
 #### Work
-Per asset, per task. E.g. `shot1/animation` or `HeroCharacter/rigging`
+
+Per asset, per task. E.g. `shot1/work/animation` or `HeroCharacter/work/rigging`
 > Synonyms: *development*.
 
 
-#### Published
+#### Publish
+
 Shared or otherwise finalised content.
-> Synonyms: *public*, *shared*, *final*
+> Synonyms: *public*, *shared*, *final*. E.g. `shot1/publish/Character01`, `HeroCharacter/publish/model`
 
 
 #### Project
+
 The project is the highest level overview. A project is also depicted as the "root" since it will hold all it encompasses, any content whatsoever. Such content is described below.
 
 
 #### Types of Items
+
 Each Type of Item has a predefined levels of hierarchy for its contained Items. By default we differentiate between two different item types: *"Shots"* and *"Assets"*. For example *Assets* have one level whereas *Shots* have two:
 
 ```
