@@ -1,34 +1,42 @@
-To define a folder structure for your project using Magenta you'll have to define a `schema.yaml` file within the project. This is a file containing path templates that can be parsed by the `Lucidity` package.
+To define a folder structure for your project using Magenta you'll tag directories with [cQuery](). For example, an asset would be tagged ".Asset".
 
-### Item-oriented Layout 
+<br>
+<br>
+<br>
 
-The directory layout we recommend is an item-oriented one where the item itself is the the top level containing all its own data within it. Within each asset we separate into different stages of the pipeline referred to as **Tasks**, for example: Modeling, Animation, LookDev, Rigging, Lighting, Compositing, etc.
+### Asset-oriented Layout 
 
-By default we differentiate between two types of items within a project: **Assets** and **Shots**. To clarify this distinction within the directory layout we separate these two types into their own folders:
+![image](https://cloud.githubusercontent.com/assets/2152766/11896464/ead92e68-a586-11e5-929c-2311eaf00399.png)
+
+Magenta differentiates between two types of content within a project: **Assets** and **Shots**. They each get their own branches on the file-system.
 
 ```
 - {project}/assets/
 - {project}/shots/
 ```
 
+<br>
+<br>
+<br>
+
+### Examples
+
 Here are some examples for **Assets**:
 
 ```
-- {project}/assets/ben/modeling/work
-- {project}/assets/ben/modeling/publish
-- {project}/assets/ben/rigging/work
-- {project}/assets/ben/rigging/publish
-- {project}/assets/ben/lookdev/work
-- {project}/assets/ben/lookdev/publish
+- {project}/assets/ben/work/modeling
+- {project}/assets/ben/work/riggging
+- {project}/assets/ben/publish/animRig
+- {project}/assets/ben/publish/simRig
+- {project}/assets/ben/publish/modelLowres
 ```
 
 Here are some examples for **Shots**:
 ```
-- {project}/shots/s01e01/sh1000/animation/work
-- {project}/shots/s01e01/sh1000/animation/publish
-- {project}/shots/s01e01/sh1000/lighting/work
-- {project}/shots/s01e01/sh1000/lighting/publish
-- {project}/shots/s01e01/sh1000/comp/work
-- {project}/shots/s01e01/sh1000/comp/publish
+- {project}/shots/s01e01/sh1000/work/animation
+- {project}/shots/s01e01/sh1000/work/lighting
+- {project}/shots/s01e01/sh1000/work/compositing
+- {project}/shots/s01e01/sh1000/publish/Ben01
+- {project}/shots/s01e01/sh1000/publish/Table01
+- {project}/shots/s01e01/sh1000/publish/masterLayer
 ```
-
