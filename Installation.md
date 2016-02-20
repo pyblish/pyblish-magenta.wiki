@@ -1,3 +1,11 @@
+##### Download the package
+
+Download the repository by cloning it locally:
+
+```
+git clone https://github.com/pyblish/pyblish-magenta.git
+```
+
 ##### Install the dependencies
 
 Pyblish Magenta has a dependency on `cquery` so be sure to install that.
